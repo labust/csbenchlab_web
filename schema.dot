@@ -1,0 +1,150 @@
+
+digraph structs {
+
+
+rankdir="LR"
+
+
+node [shape=none]
+
+alembic_version [label=<
+            <TABLE BORDER="0" CELLSPACING="0" CELLBORDER="1">
+                <TR>
+                    <TD COLSPAN="2"><B>alembic_version</B></TD>
+                </TR>
+            
+                <TR>
+                    <TD PORT="version_num_to">🔑</TD>
+                    <TD PORT="version_num_from">version_num</TD>
+                </TR>
+            
+            </TABLE>
+        >];
+        
+component [label=<
+            <TABLE BORDER="0" CELLSPACING="0" CELLBORDER="1">
+                <TR>
+                    <TD COLSPAN="2"><B>component</B></TD>
+                </TR>
+            
+                <TR>
+                    <TD PORT="id_to">🔑</TD>
+                    <TD PORT="id_from">id</TD>
+                </TR>
+            
+
+                <TR>
+                    <TD PORT="name_to">&nbsp;</TD>
+                    <TD PORT="name_from">name</TD>
+                </TR>
+            
+            </TABLE>
+        >];
+        
+controlenvironment [label=<
+            <TABLE BORDER="0" CELLSPACING="0" CELLBORDER="1">
+                <TR>
+                    <TD COLSPAN="2"><B>controlenvironment</B></TD>
+                </TR>
+            
+                <TR>
+                    <TD PORT="id_to">🔑</TD>
+                    <TD PORT="id_from">id</TD>
+                </TR>
+            
+
+                <TR>
+                    <TD PORT="name_to">&nbsp;</TD>
+                    <TD PORT="name_from">name</TD>
+                </TR>
+            
+
+                <TR>
+                    <TD PORT="description_to">&nbsp;</TD>
+                    <TD PORT="description_from">description</TD>
+                </TR>
+            
+            </TABLE>
+        >];
+        
+controller [label=<
+            <TABLE BORDER="0" CELLSPACING="0" CELLBORDER="1">
+                <TR>
+                    <TD COLSPAN="2"><B>controller</B></TD>
+                </TR>
+            
+                <TR>
+                    <TD PORT="id_to">🔑</TD>
+                    <TD PORT="id_from">id</TD>
+                </TR>
+            
+
+                <TR>
+                    <TD PORT="controller_to">&nbsp;</TD>
+                    <TD PORT="controller_from">controller</TD>
+                </TR>
+            
+            </TABLE>
+        >];
+        
+environment [label=<
+            <TABLE BORDER="0" CELLSPACING="0" CELLBORDER="1">
+                <TR>
+                    <TD COLSPAN="2"><B>environment</B></TD>
+                </TR>
+            
+                <TR>
+                    <TD PORT="id_to">🔑</TD>
+                    <TD PORT="id_from">id</TD>
+                </TR>
+            
+
+                <TR>
+                    <TD PORT="user_id_to">&nbsp;</TD>
+                    <TD PORT="user_id_from">user_id</TD>
+                </TR>
+            
+            </TABLE>
+        >];
+        
+user [label=<
+            <TABLE BORDER="0" CELLSPACING="0" CELLBORDER="1">
+                <TR>
+                    <TD COLSPAN="2"><B>user</B></TD>
+                </TR>
+            
+                <TR>
+                    <TD PORT="id_to">🔑</TD>
+                    <TD PORT="id_from">id</TD>
+                </TR>
+            
+
+                <TR>
+                    <TD PORT="username_to">&nbsp;</TD>
+                    <TD PORT="username_from">username</TD>
+                </TR>
+            
+
+                <TR>
+                    <TD PORT="email_to">&nbsp;</TD>
+                    <TD PORT="email_from">email</TD>
+                </TR>
+            
+
+                <TR>
+                    <TD PORT="hashed_password_to">&nbsp;</TD>
+                    <TD PORT="hashed_password_from">hashed_password</TD>
+                </TR>
+            
+
+                <TR>
+                    <TD PORT="is_admin_to">&nbsp;</TD>
+                    <TD PORT="is_admin_from">is_admin</TD>
+                </TR>
+            
+            </TABLE>
+        >];
+        
+environment:user_id_from:e -> user:id_to:w
+
+}
